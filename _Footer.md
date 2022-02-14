@@ -1,1 +1,1 @@
-copyright 2022  -  [McGivrer](mailto:frederic.delorme@gmail.com&subject=git home blog)
+copyright 2022  -  [McGivrer](mailto:contact.snapgames@gmail.com?subject=Git%20Home%20Blog "Contact McGivrer")
