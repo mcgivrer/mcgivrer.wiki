@@ -1,0 +1,1 @@
+copyright 2022  -  [McGivrer](mailto:frederic.delorme@gmail.com&subject=git home blog)
